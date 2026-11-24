@@ -1,13 +1,13 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="900" height="80" viewBox="0 0 900 80" role="img" aria-label="SNOWNUMB">
   <defs>
     <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
-      <stop offset="0" stop-color="#241d1e"/>
-      <stop offset="0.5" stop-color="#6b1a12"/>
-      <stop offset="1" stop-color="#E93323"/>
+      <stop offset="0" stop-color="#050505"/>
+      <stop offset="0.5" stop-color="#7C1018"/>
+      <stop offset="1" stop-color="#B91721"/>
     </linearGradient>
     <radialGradient id="glow" cx="0.92" cy="1.05" r="0.7">
-      <stop offset="0" stop-color="#E93323" stop-opacity="0.35"/>
-      <stop offset="1" stop-color="#E93323" stop-opacity="0"/>
+      <stop offset="0" stop-color="#B91721" stop-opacity="0.35"/>
+      <stop offset="1" stop-color="#B91721" stop-opacity="0"/>
     </radialGradient>
     <pattern id="grid" width="30" height="30" patternUnits="userSpaceOnUse">
       <path d="M30 0H0V30" fill="none" stroke="#ffffff" stroke-opacity="0.05"/>
@@ -27,12 +27,12 @@
   <rect width="900" height="80" rx="14" fill="url(#bg)"/>
   <rect width="900" height="80" rx="14" fill="url(#glow)"/>
   <rect width="900" height="80" rx="14" fill="url(#grid)"/>
-  <rect x="0.5" y="0.5" width="899" height="79" rx="14" fill="none" stroke="#ff7a6b" stroke-opacity="0.5"/>
+  <rect x="0.5" y="0.5" width="899" height="79" rx="14" fill="none" stroke="#ffffff" stroke-opacity="0.35"/>
 
   <!-- слева: строка терминала -->
   <g class="mono row" font-size="13" xml:space="preserve">
-    <text x="44" y="46"><tspan fill="#ff7a6b">$</tspan><tspan fill="#ece7e8"> git commit -m </tspan><tspan fill="#9fdba5">"thanks for stopping by"</tspan></text>
-    <rect class="cursor" x="331" y="34" width="7" height="14" fill="#ff6f5e"/>
+    <text x="44" y="46" textLength="312" lengthAdjust="spacing"><tspan fill="#ffffff">$</tspan><tspan fill="#f0f0f0"> git commit -m </tspan><tspan fill="#9fdba5">"thanks for stopping by"</tspan></text>
+    <rect class="cursor" x="360" y="34" width="7" height="14" fill="#ffffff"/>
   </g>
 
   <!-- справа: имя -->
