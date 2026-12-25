@@ -21,7 +21,6 @@ Fullstack разработчик, работаю с полным циклом, �
 <img src="https://skillicons.dev/icons?i=spring" />
 <img src="https://skillicons.dev/icons?i=git,docker" />
 <img src="https://skillicons.dev/icons?i=mongodb,postgres" />
-<img src="https://skillicons.dev/icons?i=linux" />
 </div>
 
 ---
