@@ -35,7 +35,7 @@
       alt="GitHub Streak"
     />
     <img
-      src="https://github-readme-stats-wheat-omega-64.vercel.app/api/top-langs/?username=S-NOWNUM-B&layout=compact&theme=dark&hide_border=true&bg_color=0d1117&title_color=ffffff&text_color=8b949e&include_all_commits=true&count_private=true&hide=dart,html,css"
+      src="https://github-readme-stats-wheat-omega-64.vercel.app/api/top-langs/?username=S-NOWNUM-B&layout=compact&theme=dark&hide_border=true&bg_color=0d1117&title_color=ffffff&text_color=8b949e&include_all_commits=true&count_private=true&hide=html,css"
       height="165"
       alt="Top Languages"
     />
